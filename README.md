@@ -14,7 +14,7 @@
 - `h8_engine/` — скрипты: `make_facts_prompt.py`, `make_h8_prompt.py`, `make_clean_prompt.py`, `check_chapter.py`, `h8_canon.py`, `run_rewrite.py`, `templates/base.txt`, `RUNBOOK.md`.
 - `skill/` — навык `book-adaptation-team` (почищенный).
 - `example/` — готовые главы 1–250 (`glavy_H8_01-250.md`, `kniga_H8_01-250.fb2`).
-
+- Сравнение «до/после»: `BEFORE_AFTER.md`.
 ## Быстрый старт
 
 1. Положите проект в `<project>/`, движок в `<project>/h8_engine/`.
@@ -44,7 +44,7 @@ Long-form book rewriting/translation engine. H8 pipeline: dry fact sheet → pro
 - `h8_engine/` — scripts: `make_facts_prompt.py`, `make_h8_prompt.py`, `make_clean_prompt.py`, `check_chapter.py`, `h8_canon.py`, `run_rewrite.py`, `templates/base.txt`, `RUNBOOK.md`.
 - `skill/` — `book-adaptation-team` skill (sanitized).
 - `example/` — finished chapters 1–250 (`glavy_H8_01-250.md`, `kniga_H8_01-250.fb2`).
-
+- Before/after comparison: `BEFORE_AFTER.md`.
 ## Quick start
 
 1. Put your project in `<project>/`, engine in `<project>/h8_engine/`.
