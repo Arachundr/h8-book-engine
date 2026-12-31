@@ -1,0 +1,9 @@
+log_*.txt
+work/
+__pycache__/
+*.pyc
+*.raw.json
+*.raw.txt
+*.tsv
+.env
+*.key
